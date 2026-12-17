@@ -1,8 +1,3 @@
--- =====================================================
--- Database: DeveloperTracker  (jalankan di pgAdmin > Query Tool)
--- Buat dulu database "DeveloperTracker", lalu jalankan file ini.
--- =====================================================
-
 -- STEP 1: Tabel
 CREATE TABLE IF NOT EXISTS proyek
 (
@@ -129,8 +124,3 @@ BEGIN
     ORDER BY p.id_proyek;
 END;
 $$;
-
--- Tes cepat:
--- SELECT * FROM dev_stat_proyek();
--- SELECT dev_insert('Budi', 'Web Company Profile', 'Fulltime', 10, 2);
--- SELECT * FROM dev_select();
