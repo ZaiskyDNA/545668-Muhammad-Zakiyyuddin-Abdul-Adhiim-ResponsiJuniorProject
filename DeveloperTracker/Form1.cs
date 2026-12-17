@@ -120,26 +120,6 @@ namespace DeveloperTracker
                 $"_proyek LIKE '%{aman}%' OR _status LIKE '%{aman}%'";
         }
 
-        // Warna baris sesuai grade: A/B hijau, C kuning, D/E merah.
-        private void dgvData_DataBindingComplete(object sender, DataGridViewBindingCompleteEventArgs e)
-        {
-            if (!dgvData.Columns.Contains("Grade")) return;
-
-            foreach (DataGridViewRow baris in dgvData.Rows)
-            {
-                string grade = baris.Cells["Grade"].Value?.ToString() ?? "";
-                Color warna = grade switch
-                {
-                    "A" or "B" => Color.FromArgb(198, 239, 206),
-                    "C" => Color.FromArgb(255, 235, 156),
-                    "D" or "E" => Color.FromArgb(255, 199, 206),
-                    _ => Color.White
-                };
-                baris.DefaultCellStyle.BackColor = warna;
-                baris.DefaultCellStyle.ForeColor = Color.Black;
-            }
-        }
-
         private void label1_Click(object sender, EventArgs e)
         {
 
@@ -151,6 +131,11 @@ namespace DeveloperTracker
         }
 
         private void cbStatus_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dgvData_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
         }

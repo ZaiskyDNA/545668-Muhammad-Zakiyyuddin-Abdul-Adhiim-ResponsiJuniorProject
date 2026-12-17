@@ -10,8 +10,6 @@ namespace DeveloperTracker
             return Math.Max(0, 100 * (1- (2 * Bug)/(3 * Fitur)));
         }
 
-        // Gaji pokok = gaji per fitur * jumlah fitur. Tidak ada bonus/potongan.
-
         public override decimal HitungTotalGaji()
         {
             if (HitungSkor() < 50)

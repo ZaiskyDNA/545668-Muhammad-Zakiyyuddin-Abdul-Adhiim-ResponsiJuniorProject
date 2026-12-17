@@ -2,9 +2,7 @@
 {
     partial class Form1
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
+
         private System.ComponentModel.IContainer components = null;
 
         /// <summary>
@@ -113,7 +111,7 @@
             dgvData.Size = new Size(1251, 358);
             dgvData.TabIndex = 5;
             dgvData.CellClick += dgvData_CellClick;
-            dgvData.DataBindingComplete += dgvData_DataBindingComplete;
+            dgvData.CellContentClick += dgvData_CellContentClick;
             // 
             // btnInsert
             // 
